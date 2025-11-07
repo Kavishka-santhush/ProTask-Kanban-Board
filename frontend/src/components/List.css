@@ -1,0 +1,78 @@
+.list {
+  background-color: #ebecf0;
+  border-radius: 8px;
+  min-width: 272px;
+  max-width: 272px;
+  display: flex;
+  flex-direction: column;
+  max-height: 100%;
+}
+
+.list-header {
+  padding: 10px 12px;
+  font-weight: 600;
+}
+
+.list-header h3 {
+  font-size: 14px;
+  color: #172b4d;
+  margin: 0;
+}
+
+.cards-container {
+  padding: 0 8px;
+  overflow-y: auto;
+  flex: 1;
+  min-height: 20px;
+}
+
+.cards-container.dragging-over {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.no-cards {
+  min-height: 20px;
+}
+
+.list-footer {
+  padding: 8px;
+}
+
+.add-card-form {
+  background-color: white;
+  border-radius: 4px;
+  padding: 8px;
+  box-shadow: 0 1px 0 rgba(9, 30, 66, 0.13);
+}
+
+.card-textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  resize: none;
+  font-family: inherit;
+  font-size: 14px;
+  padding: 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.add-card-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-add-card {
+  background-color: transparent;
+  color: #5e6c84;
+  width: 100%;
+  padding: 8px;
+  text-align: left;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.btn-add-card:hover {
+  background-color: rgba(9, 30, 66, 0.08);
+  color: #172b4d;
+}

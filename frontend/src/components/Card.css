@@ -1,0 +1,116 @@
+.card {
+  background-color: white;
+  border-radius: 4px;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  box-shadow: 0 1px 0 rgba(9, 30, 66, 0.13);
+  cursor: pointer;
+  transition: background-color 0.1s;
+  position: relative;
+}
+
+.card:hover {
+  background-color: #f4f5f7;
+}
+
+.card.dragging {
+  opacity: 0.5;
+  transform: rotate(5deg);
+}
+
+.card-title {
+  font-size: 14px;
+  color: #172b4d;
+  word-wrap: break-word;
+}
+
+.card-description-indicator {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  font-size: 12px;
+}
+
+.card-modal {
+  max-width: 600px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #333;
+}
+
+.btn-close {
+  background: none;
+  border: none;
+  font-size: 32px;
+  color: #666;
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+.btn-close:hover {
+  background-color: #f4f5f7;
+}
+
+.card-details {
+  margin-bottom: 20px;
+}
+
+.detail-section {
+  margin-bottom: 20px;
+}
+
+.detail-section h3 {
+  font-size: 14px;
+  color: #5e6c84;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.detail-section p {
+  font-size: 14px;
+  color: #172b4d;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.card-edit-form .form-group {
+  margin-bottom: 16px;
+}
+
+.card-edit-form label {
+  display: block;
+  font-size: 14px;
+  color: #5e6c84;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.btn-danger {
+  background-color: #eb5a46;
+  color: white;
+  padding: 10px 20px;
+}
+
+.btn-danger:hover {
+  background-color: #cf513d;
+}

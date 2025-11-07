@@ -1,0 +1,78 @@
+.board {
+  height: calc(100vh - 60px);
+  overflow-x: auto;
+  overflow-y: hidden;
+  background-color: #0079bf;
+  padding: 20px;
+}
+
+.board-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.board-header h1 {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.btn-back {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 8px 16px;
+}
+
+.btn-back:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.lists-container {
+  display: flex;
+  gap: 12px;
+  height: calc(100vh - 140px);
+  padding-bottom: 20px;
+}
+
+.add-list-container {
+  min-width: 272px;
+  max-width: 272px;
+}
+
+.add-list-form {
+  background-color: #ebecf0;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.add-list-form .form-control {
+  margin-bottom: 8px;
+  padding: 8px;
+}
+
+.add-list-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-sm {
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.btn-add-list {
+  background-color: rgba(255, 255, 255, 0.24);
+  color: white;
+  width: 100%;
+  padding: 12px;
+  text-align: left;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-add-list:hover {
+  background-color: rgba(255, 255, 255, 0.32);
+}
